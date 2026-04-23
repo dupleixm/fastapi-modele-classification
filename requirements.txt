@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+joblib
+scikit-learn==1.7.2
+pydantic
+python-dotenv
+supabase
+sqlalchemy
+psycopg2-binary
+requests
+
